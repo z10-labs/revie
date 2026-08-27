@@ -1,0 +1,59 @@
+/* Primitive → semantic. Override this file per project; do not edit primitives.css to rebrand. */
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap");
+
+:root {
+  /* Primitive */
+  --ink-950: #1c1917;
+  --ink-700: #44403c;
+  --ink-500: #78716c;
+  --paper-50: #f7f1e6;
+  --paper-100: #efe6d4;
+  --paper-000: #fbf7ef;
+  --line-300: #d4cbb8;
+  --oxide-600: #b42318;
+  --oxide-700: #8f1d14;
+  --clay-500: #9a6b3f;
+
+  --font-display: "Fraunces", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", Helvetica, sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2.5rem;
+  --space-7: 4rem;
+  --space-8: 6.5rem;
+
+  --step-caption: 0.75rem;
+  --step-body: 1rem;
+  --step-lead: 1.25rem;
+  --step-title: 1.75rem;
+  --step-display: 3.25rem;
+
+  --leading-tight: 1.15;
+  --leading-body: 1.55;
+  --measure: 38rem;
+  --radius: 2px;
+  --line: 1px;
+
+  /* Semantic */
+  --color-bg: var(--paper-50);
+  --color-bg-raised: var(--paper-000);
+  --color-bg-sunken: var(--paper-100);
+  --color-text: var(--ink-950);
+  --color-text-muted: var(--ink-500);
+  --color-text-soft: var(--ink-700);
+  --color-accent: var(--oxide-600);
+  --color-accent-hover: var(--oxide-700);
+  --color-border: var(--line-300);
+  --color-mark: var(--clay-500);
+
+  --font-heading: var(--font-display);
+  --font-ui: var(--font-body);
+
+  --page-pad: var(--space-6);
+  --gap: var(--space-4);
+}
